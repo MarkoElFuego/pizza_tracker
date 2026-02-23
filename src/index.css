@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Code', 'Fira Code', monospace;
+}
+
+/* Brutalist utility classes */
+.font-display {
+  font-family: 'Anton', sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.font-graffiti {
+  font-family: 'Permanent Marker', cursive;
+}
+
+.font-body {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.brutal-shadow {
+  box-shadow: 8px 8px 0px 0px #000;
+}
+
+.brutal-shadow-sm {
+  box-shadow: 4px 4px 0px 0px #000;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Diagonal stripes pattern for progress bars */
+.pattern-stripes {
+  background-image: repeating-linear-gradient(45deg,
+      transparent,
+      transparent 15px,
+      rgba(0, 0, 0, 0.08) 15px,
+      rgba(0, 0, 0, 0.08) 30px);
+}
+
+/* Map container zoom controls */
+.map-controls button {
+  transition: all 0.15s;
+}
+
+.map-controls button:hover {
+  transform: translateY(-2px);
+}
+
+.map-controls button:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
